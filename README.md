@@ -1,8 +1,10 @@
 ## Hi there 👋
 
 - My name is Liulixuan.
+- 💬 I come from China.
 - 🔭 I’m a student at DCU.
-- 🌱 I’m currently learning WebTransport.
+- ✨ I'm 20 years old this year.
+- 🌱 I’m currently learning AI.
 - 📫 How to reach me:liulixuan347@gmail.com/ waking347@qq.com
 
 <!--
